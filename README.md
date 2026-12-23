@@ -1,87 +1,37 @@
-🍴 Business Data Management Capstone – Bhole Bharit and Nashta Center
-📌 Project Overview
+# Restaurant Business Analytics – IIT Madras BDM Capstone
 
-This repository contains my IIT Madras Business Data Management (BDM) Capstone Project, where I applied data-driven methods to analyze and optimize a local restaurant’s sales, purchases, and inventory. The objective was to increase sales, improve profitability, and design sustainable customer acquisition strategies.
+End-to-end business data management project for a local restaurant: digitising its sales,
+purchase and inventory records, analysing them, and recommending ways to improve profitability.
 
-🎯 Problem Statement
+![Dashboard](05_Dashboard/screenshots/overview.png)
 
-Bhole Bharit and Nashta Center, a small restaurant in Jalgaon, faced challenges such as:
+## Project pipeline
+| Stage | What it contains |
+|---|---|
+| [01 Proposal](01_Proposal/) | Business problem, objectives and data collection plan |
+| [02 Mid-term Report](02_Midterm_Report/) | Data cleaning and descriptive statistics |
+| [03 Final Report](03_Final_Report/) | Full analysis, insights and recommendations |
+| [04 Presentation](04_Presentation/) | Summary slides |
+| [05 Dashboard](05_Dashboard/) | Interactive Power BI dashboard |
 
-Lack of digital records for sales and purchases.
+## Problem statement
+The restaurant kept handwritten records and had no clear view of which items, weeks or
+expenses were driving profit or loss.
 
-Inefficient inventory management leading to high costs and wastage.
+## Approach
+1. **Data collection:** digitised sales, purchase and inventory records
+2. **Data cleaning:** fixed missing values, inconsistent item names and date formats
+3. **Analysis:** descriptive statistics, regression, clustering and menu engineering
+4. **Visualisation:** pivot dashboards in Excel and an interactive Power BI report
+5. **Recommendations:** pricing, menu and cost-control actions
 
-Low customer retention due to limited marketing and service delays.
+## Key insights
+- Week 12 recorded the highest revenue; expenses exceeded revenue in Weeks 10 and 13.
+- (add 2–3 more findings from the final report)
 
-Misleading restaurant branding and poor menu optimization.
+## Tools & skills
+Power BI · DAX · Excel (pivot tables) · Python (Pandas) · Regression · Clustering · Menu engineering
 
-The goal of this project was to digitize their data, analyze sales patterns, and recommend strategies for profitability and growth.
-
-🛠️ Approach
-
-Data Collection & Cleaning
-
-Collected primary data from owner’s handwritten records and observations.
-
-Created structured datasets in Excel and Python (pandas).
-
-Analysis Techniques
-
-Descriptive Statistics → sales trends, profit margins, daily/weekly averages.
-
-Correlation & Regression → dependencies between sales, costs, and raw materials.
-
-Clustering & Menu Engineering → identified high-profit vs. low-profit dishes.
-
-Pivot Tables & Charts → sales visualization by order method (Dine-In, Parcel, Zomato).
-
-Tools Used
-
-Python: pandas, matplotlib, seaborn
-
-Excel: Pivot tables, Pivot charts, SUMIF, VLOOKUP
-
-📊 Key Findings
-
-Average Daily Sales: ₹3,212 with 16.6% monthly profit margin.
-
-Order Methods: Parcel (49%) was most profitable; Dine-In had higher per-order value.
-
-Best Sellers: Shev Bhaji, Dal Tadka, Jira Rice (high sales & high profit).
-
-Cost Drivers: Grocery (especially oil, onions, and paneer) caused major expense volatility.
-
-Customer Behavior: 83% of revenue came from frequent small orders, mostly via parcels.
-
-💡 Recommendations
-
-Rebrand & Market: Rename restaurant for clarity; adopt digital/social media marketing.
-
-Optimize Menu: Promote high-profit items; remove/adjust low-performing dishes.
-
-Improve Dine-In Experience: Enhance ambience and run offers to increase high-value dine-in sales.
-
-Inventory Strategy: Buy onions, oil, and spices in bulk; invest in storage to reduce waste.
-
-Customer Retention: Introduce loyalty programs for parcel customers.
-
-🚀 Outcomes
-
-Built a data-driven business model to help the restaurant optimize operations.
-
-Delivered insights that could increase profitability, improve efficiency, and enhance customer satisfaction.
-
-📂 Repository Structure
-├── Proposal.pdf  
-├── Midterm_Report.pdf  
-├── Final_Report.pdf  
-├── Presentation.pdf  
-└── Data (Sales, Purchases, Inventory)
-
-📌 Future Work
-
-Automate sales and purchase recording with a simple POS system.
-
-Deploy a dashboard (Flask/Streamlit) for real-time sales and inventory monitoring.
-
-Extend analysis with predictive modeling to forecast demand.
+## Author
+Dnyaneshwari Mahajan · BS in Data Science, IIT Madras
+[LinkedIn](your-link) · [Portfolio](your-link)
